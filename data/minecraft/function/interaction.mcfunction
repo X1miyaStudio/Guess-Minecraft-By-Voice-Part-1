@@ -1,4 +1,4 @@
-$scoreboard players set #give give $(amout)
+$scoreboard players set #give give $(amount)
 execute if score #give give matches 0 run give @s snow_golem_spawn_egg[entity_data={id:"minecraft:marker",Tags:["spawn_lock"]},item_name={text:"Установщик Lock Interaction",color:"gold",italic:false}] 1
 execute if score #give give matches 0 run title @s actionbar ["","Вы получили ",{"color":"#ffaa00","bold":true,"text":"Установщик Lock Interaction"},"!"]
 execute if score #give give matches 0 run execute at @s run playsound block.note_block.pling master @s ~ ~ ~ 3

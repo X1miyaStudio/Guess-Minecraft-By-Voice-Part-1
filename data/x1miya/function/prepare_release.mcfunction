@@ -5,6 +5,10 @@
 # ============================================================
 
 # 1. Звуки, титулы, время и погода
+schedule clear x1miya:x1miya/basic/titles/x1miyastudio
+schedule clear x1miya:x1miya/basic/titles/author
+schedule clear x1miya:x1miya/basic/titles/coders
+schedule clear x1miya:x1miya/basic/titles/builders
 stopsound @a
 title @a clear
 title @a actionbar ""
@@ -28,6 +32,7 @@ setblock -650 -14 -2549 minecraft:warped_button[powered=false,facing=north,face=
 setblock -405 -13 -2483 minecraft:crimson_button[powered=false,facing=west,face=wall]
 
 # 4. Сброс всех игровых счетов и статистики забега
+scoreboard players set #initialized level 1
 scoreboard players set #player level 0
 scoreboard players set @a level 0
 scoreboard players set #player streak 0

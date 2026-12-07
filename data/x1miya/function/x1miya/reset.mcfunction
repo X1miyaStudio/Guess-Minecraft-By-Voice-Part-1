@@ -25,3 +25,10 @@ scoreboard objectives add streak dummy
 scoreboard objectives add mistakes dummy
 scoreboard objectives add replays dummy
 scoreboard objectives add lvl_replays dummy
+
+schedule clear x1miya:x1miya/basic/titles/x1miyastudio
+schedule clear x1miya:x1miya/basic/titles/author
+schedule clear x1miya:x1miya/basic/titles/coders
+schedule clear x1miya:x1miya/basic/titles/builders
+
+scoreboard players set #initialized level 1

@@ -19,3 +19,6 @@ execute as @a at @s run playsound minecraft:ui.toast.challenge_complete master @
 
 # Даем доступ к триггеру (включаем его)
 scoreboard players enable @a rate
+
+# Запуск финальных титров
+schedule function x1miya:x1miya/basic/titles/x1miyastudio 5s

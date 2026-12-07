@@ -1,6 +1,6 @@
 title @a title ["",{"text":"1","bold":true,"obfuscated":true,"color":"dark_red"},{"text":"\u0411\u0438\u043b\u0434\u0435\u0440\u044b","bold":true,"color":"dark_green"},{"text":"1","bold":true,"obfuscated":true,"color":"dark_red"}]
 title @a subtitle ["",{"text":"1","obfuscated":true,"color":"dark_green"},{"text":"Qweezik и Senior_Mixsily","color":"dark_red"},{"text":"1","obfuscated":true,"color":"dark_green"}]
-execute as @a at @s run playsound minecraft:block.anvil.land master @a ~ ~ ~ 2 1
-team join Passed @a
+execute as @a at @s run playsound minecraft:block.anvil.land master @s ~ ~ ~ 2 1
+team join Passed @a[team=!X1miyaStudio]
 tellraw @a "<???> Вы теперь можете изменить свой игровой режим"
 
